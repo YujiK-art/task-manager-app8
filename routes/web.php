@@ -28,3 +28,6 @@ Route::middleware('auth')->group(function () {
     Route::resource('tasks', TaskController::class);
 });
 
+Route::get('/', function () {
+    return response('OK', 200);
+});
